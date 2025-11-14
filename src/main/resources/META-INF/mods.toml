@@ -1,0 +1,27 @@
+modLoader="javafml" #mandatory
+loaderVersion="[47,)" # Forge 1.20.1 uses loader version 47.x.x
+license="MIT" # or your chosen license
+#issueTrackerURL="https://github.com/yourusername/FoodAdditions/issues"
+
+[[mods]]
+modId="foodadditions" # MUST match @Mod value in your main class
+version="1.0.0" # your mod version
+displayName="Food Additions" # name shown in Mods list
+authors="Niall Stokes" # your name
+description='''
+Adds new food items and recipes to Minecraft.
+'''
+
+[[dependencies.foodadditions]]
+modId="forge"
+mandatory=true
+versionRange="[47.0.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.foodadditions]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
